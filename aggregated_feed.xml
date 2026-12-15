@@ -3,159 +3,291 @@
     <title>RSS Aggregator Feed</title>
     <link>https://abdoullah-code.github.io/rss-aggregator/aggregated_feed.xml</link>
     <description>An aggregated feed of Technology-related news</description>
-    <lastBuildDate>Mon, 14 Dec 2026 22:07:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:31:46 GMT</lastBuildDate>
     <item>
-      <title>Kodiak launches daily driverless freight runs in Texas</title>
-      <link>https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas</link>
-      <pubDate>2026-12-14T17:00:00-05:00</pubDate>
-      <guid isPermaLink="false">https://www.theverge.com/?p=1055949</guid>
-      <description>Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, [&#8230;]...</description>
+      <title>Former Microsoft exec Joe Belfiore is back with a new AI app</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch</link>
+      <pubDate>2026-12-15T11:30:00-05:00</pubDate>
+      <guid isPermaLink="false">https://www.theverge.com/?p=1056001</guid>
+      <description>There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from [&#8230;]</description>
     </item>
     <item>
-      <title>Google&#8217;s New Gemini Agent Turns Its Suite of Apps Into &#8216;One Continuous Conversation&#8217;</title>
-      <link>https://gizmodo.com/googles-new-gemini-agent-turns-its-suite-of-apps-into-one-continuous-conversation-2000852562</link>
-      <pubDate>Mon, 14 Dec 2026 21:53:05 +0000</pubDate>
-      <guid isPermaLink="false">https://gizmodo.com/?p=2000852562</guid>
-      <description>Like Meta&#8217;s Muse and OpenAI&#8217;s Dots, the new agent is being sold as an always-on digital assistant that knows how to balance being proactive with keeping quiet.</description>
-    </item>
-    <item>
-      <title>Claude can build widgets for iOS and Android devices</title>
-      <link>https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/</link>
-      <pubDate>Mon, 14 Dec 2026 21:21:53 +0000</pubDate>
-      <guid isPermaLink="false">https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/</guid>
-      <description>The feature is in beta, but its utility may vary depending on your plan's usage limits.</description>
-    </item>
-    <item>
-      <title>Claude peut d&#233;sormais cr&#233;er des widgets sur mesure sur iPhone et Android avec un simple prompt</title>
-      <link>https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3364983_claude-peut-desormais-creer-des-widgets-sur-mesure-sur-iphone-et-android-avec-un-simple-prompt</link>
-      <pubDate>Mon, 14 Dec 2026 21:15:02 +0000</pubDate>
-      <guid isPermaLink="false">https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3364983_claude-peut-desormais-creer-des-widgets-sur-mesure-sur-iphone-et-android-avec-un-simple-prompt</guid>
+      <title>La Google Pixel Watch 5 est notre montre connect&#233;e pr&#233;f&#233;r&#233;e de l&#8217;ann&#233;e 2026 et elle chute &#224; 238 &#8364;</title>
+      <link>https://www.frandroid.com/bons-plans/3319973_la-google-pixel-watch-5-est-notre-montre-connectee-preferee-de-lannee-2026-et-elle-chute-a-238-euros</link>
+      <pubDate>Tue, 15 Dec 2026 16:25:56 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/bons-plans/3319973_la-google-pixel-watch-5-est-notre-montre-connectee-preferee-de-lannee-2026-et-elle-chute-a-238-euros</guid>
       <description>
-Anthropic d&#233;ploie en b&#234;ta une fonction permettant &#224; Claude de concevoir des widgets d'&#233;cran d'accueil sur mesure &#224; partir d'une simple requ&#234;te en langage naturel, sur iPhone, iPad et Android. Une mani&#232;re d'installer l'IA en permanence sous ses yeux, r&#233;serv&#233;e toutefois aux abonn&#233;s payants et au prix d'une consommation continue du quota d'utilisation.
-...</description>
-    </item>
-    <item>
-      <title>Tuta takes on Google Drive and Microsoft OneDrive with quantum-resistant cloud storage, backed by German government funding</title>
-      <link>https://www.techradar.com/pro/tuta-takes-on-google-drive-and-microsoft-onedrive-with-quantum-resistant-cloud-storage-backed-by-german-government-funding</link>
-      <pubDate>Mon, 14 Dec 2026 21:15:00 +0000</pubDate>
-      <guid isPermaLink="false">8Eh9v4pTxFURaCSjrxLo7F</guid>
-      <description>Tuta Drive is now available as a public beta for existing subscribers, promising the post quantum cryptography advised by the US government.</description>
-    </item>
-    <item>
-      <title>OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac</title>
-      <link>https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt</link>
-      <pubDate>Mon, 14 Dec 2026 21:02:50 +0000</pubDate>
-      <guid isPermaLink="false">04bbT8xQ8grPQNbDemNDQSZ</guid>
-      <description>OpenAI's Skydive lets ChatGPT see your Mac screen and click, type, and navigate apps at high speed. What it does and who gets it.</description>
-    </item>
-    <item>
-      <title>A Woman&#8217;s Weight-Loss Drug Left Her So Malnourished Her Immune System Crashed</title>
-      <link>https://gizmodo.com/a-womans-weight-loss-drug-left-her-so-malnourished-her-immune-system-crashed-2000852430</link>
-      <pubDate>Mon, 14 Dec 2026 21:00:38 +0000</pubDate>
-      <guid isPermaLink="false">https://gizmodo.com/?p=2000852430</guid>
-      <description>The woman was eating less than one child-sized meal a day after nine months of GLP-1 use.</description>
-    </item>
-    <item>
-      <title>Miles Morales Won&#8217;t Appear in the MCU Anytime Soon, Says Kevin Feige</title>
-      <link>https://gizmodo.com/miles-morales-wont-appear-in-the-mcu-anytime-soon-says-kevin-feige-2000852443</link>
-      <pubDate>Mon, 14 Dec 2026 21:00:25 +0000</pubDate>
-      <guid isPermaLink="false">https://gizmodo.com/?p=2000852443</guid>
-      <description>Morales was a huge part of Jonathan Hickman's 'Secret Wars' comic book storyline, but he won't be making the jump to the MCU.</description>
-    </item>
-    <item>
-      <title>Where did the Roku Channel go? Here's what you need to know</title>
-      <link>https://www.engadget.com/2343082/where-did-the-roku-channel-go/</link>
-      <pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
-      <guid isPermaLink="false">https://www.engadget.com/2343082/where-did-the-roku-channel-go/</guid>
-      <description>Where did the Roku Channel go? It hasn't actually disappeared.</description>
-    </item>
-    <item>
-      <title>RTO should focus less on number of in-office days&#8212;and more on this, research says</title>
-      <link>https://www.fastcompany.com/91657944/rto-should-focus-less-on-number-of-in-office-days-and-more-on-this-research-says</link>
-      <pubDate>2026-12-14T21:00:00</pubDate>
-      <guid isPermaLink="false">https://www.fastcompany.com/91657944/rto-should-focus-less-on-number-of-in-office-days-and-more-on-this-research-says</guid>
-      <description>Whether working from home boosts or hinders productivity may depend on how managers allocate work&#8212;so the current RTO debate may be missing the point.
-Are employees more productive at home or in the office? Business leaders and economists have been grappling with this question since the pandemic prompted a massive increase in remote work nearly seven years ago....</description>
-    </item>
-    <item>
-      <title>Court docs detail Meta's plans to buy millions of dollars worth of books for AI training</title>
-      <link>https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/</link>
-      <pubDate>Mon, 14 Dec 2026 20:55:53 +0000</pubDate>
-      <guid isPermaLink="false">https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/</guid>
-      <description>Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.</description>
-    </item>
-    <item>
-      <title>The EPA is about to pull the plug on 30 years of environmental records</title>
-      <link>https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters</link>
-      <pubDate>2026-12-14T15:48:44-05:00</pubDate>
-      <guid isPermaLink="false">https://www.theverge.com/?p=1055987</guid>
-      <description>The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save [&#8230;]...</description>
-    </item>
-    <item>
-      <title>OpenAI&#8217;s Skydive is so much more than voice control for your Mac &#8212; and its demo nearly brought me to tears</title>
-      <link>https://www.techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears</link>
-      <pubDate>Mon, 14 Dec 2026 20:47:24 +0000</pubDate>
-      <guid isPermaLink="false">pmUH4ybR8L2UiVTGfoUai7</guid>
-      <description>OpenAI unveils Skydive, a natural-language, voice-controlled AI for your Mac, with some major accessibility implications.</description>
-    </item>
-    <item>
-      <title>Perplexity raises at $35 billion valuation with participation from Nvidia</title>
-      <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
-      <pubDate>Mon, 14 Dec 2026 20:41:52 +0000</pubDate>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198430</guid>
-      <description>Perplexity's pivot to enterprise AI is working.</description>
-    </item>
-    <item>
-      <title>Waymo robotaxis outperform even the safest human drivers &#8212; insurance giant analyzed 220 million miles of driving and found some intriguing insights</title>
-      <link>https://www.techradar.com/pro/waymo-robotaxis-outperform-even-the-safest-human-drivers-insurance-giant-analyzed-220-million-miles-of-driving-and-found-some-intriguing-insights</link>
-      <pubDate>Mon, 14 Dec 2026 20:35:00 +0000</pubDate>
-      <guid isPermaLink="false">yT6zrHZfQeuwpTpudJ7TPC</guid>
-      <description>Annual Waymo assessment reveals strong performance against other vehicles, even those equipped with ADAS.</description>
-    </item>
-    <item>
-      <title>This Absolutely Terrifying Bird Is Very Unhappy&#8212;Despite Being a Photo Contest Winner</title>
-      <link>https://gizmodo.com/this-absolutely-terrifying-bird-is-very-unhappy-despite-being-a-photo-contest-winner-2000852341</link>
-      <pubDate>Mon, 14 Dec 2026 20:30:59 +0000</pubDate>
-      <guid isPermaLink="false">https://gizmodo.com/?p=2000852341</guid>
-      <description>This yellow puffball is not pleased.</description>
-    </item>
-    <item>
-      <title>How to watch Michael Sheen: A Stage for Wales online for free from anywhere</title>
-      <link>https://www.techradar.com/entertainment/tv-shows/how-to-watch-michael-sheen-a-stage-for-wales-online</link>
-      <pubDate>Mon, 14 Dec 2026 20:30:00 +0000</pubDate>
-      <guid isPermaLink="false">ZdkkojcaEapGtTNb45Sxte</guid>
-      <description>Here's how to watch Michael Sheen: A Stage for Wales for free online, following the actor's ambitious plans to bring a new national theatre to Wales.</description>
-    </item>
-    <item>
-      <title>What are companies getting wrong about AI? Here&#8217;s what a survey of 21,500 workers found</title>
-      <link>https://www.fastcompany.com/91657880/what-are-companies-getting-wrong-about-ai-heres-what-a-survey-of-21500-workers-found</link>
-      <pubDate>2026-12-14T20:30:00</pubDate>
-      <guid isPermaLink="false">https://www.fastcompany.com/91657880/what-are-companies-getting-wrong-about-ai-heres-what-a-survey-of-21500-workers-found</guid>
-      <description>New research from EY suggests that companies have largely succeeded in getting employees to embrace AI but are struggling to unlock the technology&#8217;s full potential.
-In 2026, AI became almost ubiquitous in the workplace. The benefits, however, remain uneven.</description>
-    </item>
-    <item>
-      <title>Apple Delays Always-Listening Features Due to Community &#8216;Feedback&#8217;</title>
-      <link>https://gizmodo.com/apple-live-rewind-siri-recap-audio-intelligence-delay-2000852453</link>
-      <pubDate>Mon, 14 Dec 2026 20:21:07 +0000</pubDate>
-      <guid isPermaLink="false">https://gizmodo.com/?p=2000852453</guid>
-      <description>Apple is hitting pause on its controversial Siri Recap and Live Rewind 'Audio Intelligence' features, which will remain in public/developer beta, but not be rolled out en masse quite yet.</description>
-    </item>
-    <item>
-      <title>Streamer xQc Is &#8216;Rage-Prompting&#8217; a Video Game With OpenAI&#8217;s Help. He Should Probably Relax</title>
-      <link>https://gizmodo.com/streamer-xqc-is-rage-prompting-a-video-game-with-openais-help-he-should-probably-relax-2000852426</link>
-      <pubDate>Mon, 14 Dec 2026 20:20:58 +0000</pubDate>
-      <guid isPermaLink="false">https://gizmodo.com/?p=2000852426</guid>
-      <description>Tokenmaxxing is so early 2026, man.</description>
-    </item>
-    <item>
-      <title>Recharge en appartement : comment Renault veut r&#233;mun&#233;rer les r&#233;sidents qui laissent leur voiture &#233;lectrique branch&#233;e la nuit</title>
-      <link>https://www.frandroid.com/survoltes/voitures-electriques/3364965_recharge-en-appartement-comment-renault-veut-remunerer-les-residents-qui-laissent-leur-voiture-electrique-branchee-la-nuit</link>
-      <pubDate>Mon, 14 Dec 2026 20:11:00 +0000</pubDate>
-      <guid isPermaLink="false">https://www.frandroid.com/survoltes/voitures-electriques/3364965_recharge-en-appartement-comment-renault-veut-remunerer-les-residents-qui-laissent-leur-voiture-electrique-branchee-la-nuit</guid>
-      <description>
-Renault et Tohmo d&#233;ploient en France la premi&#232;re offre de recharge bidirectionnelle pens&#233;e pour les parkings d'immeuble. La promesse consiste &#224; diviser par deux le prix du plein pour les automobilistes qui laissent leur voiture branch&#233;e la nuit, mais les conditions d'acc&#232;s restent particuli&#232;rement s&#233;lectives.
+&#201;cran ultra-lumineux, suivi GPS pr&#233;cis et autonomie confortable : la Google Pixel Watch 5 coche toutes les cases pour accompagner les sportifs au quotidien. Gr&#226;ce &#224; une ODR, la version 41 mm (GPS) tombe &#224; 238,99 euros sur Amazon, contre 419 euros &#224; son lancement.
 </description>
+    </item>
+    <item>
+      <title>Pr&#234;t pour GTA VI : ce monstre gamer Lenovo avec RTX 5090 perd 600 &#8364; juste avant No&#235;l</title>
+      <link>https://www.frandroid.com/bons-plans/3365887_pret-pour-gta-vi-ce-monstre-gamer-lenovo-avec-rtx-5090-perd-600-e-juste-avant-noel</link>
+      <pubDate>Tue, 15 Dec 2026 16:21:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/bons-plans/3365887_pret-pour-gta-vi-ce-monstre-gamer-lenovo-avec-rtx-5090-perd-600-e-juste-avant-noel</guid>
+      <description>
+Le Lenovo Legion Pro 7 16IAX10H n'est pas un laptop qui ne se r&#233;sume qu'&#224; ses performances puisqu'il se pr&#233;sente avec un bel &#233;cran OLED de 16 pouces offrant un taux de rafra&#238;chissement de 240 Hz. &#192; l'approche de No&#235;l, il est disponible pour moins de 4 500 euros.
+</description>
+    </item>
+    <item>
+      <title>AI Pendants Just Won&#8217;t Quit</title>
+      <link>https://gizmodo.com/ai-pendants-htc-meta-muse-charm-2000852742</link>
+      <pubDate>Tue, 15 Dec 2026 16:15:04 +0000</pubDate>
+      <guid isPermaLink="false">https://gizmodo.com/?p=2000852742</guid>
+      <description>HTC appears to be working on a big ol' AI puck.</description>
+    </item>
+    <item>
+      <title>This Android 17 privacy feature protects your AI activity, but only for some users</title>
+      <link>https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/</link>
+      <pubDate>Tue, 15 Dec 2026 16:15:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/</guid>
+      <description>AI seal locks personal AI data in a hardware vault.</description>
+    </item>
+    <item>
+      <title>#FrandroidOffreMoi un NAS UGREEN NASync DXP4800 Pro + 2 disques durs de 2 To</title>
+      <link>https://www.frandroid.com/humanoid/3366091_frandroidoffremoi-un-nas-ugreen-nasync-dxp4800-pro-2-disques-durs-de-2-to</link>
+      <pubDate>Tue, 15 Dec 2026 16:15:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/humanoid/3366091_frandroidoffremoi-un-nas-ugreen-nasync-dxp4800-pro-2-disques-durs-de-2-to</guid>
+      <description>
+La 15e case du calendrier #FrandroidOffreMoi s'ouvre sur un cadeau id&#233;al pour s&#233;curiser vos donn&#233;es : le pack UGREEN NASync DXP4800 Pro avec deux disques durs de 2 To ! Voici comment tenter de remporter ce serveur de stockage maison.
+</description>
+    </item>
+    <item>
+      <title>Stormy Weather May Impact Holiday Travel Across the Central and Eastern US Next Week</title>
+      <link>https://gizmodo.com/stormy-weather-may-impact-holiday-travel-across-the-central-and-eastern-us-next-week-2000852736</link>
+      <pubDate>Tue, 15 Dec 2026 16:10:06 +0000</pubDate>
+      <guid isPermaLink="false">https://gizmodo.com/?p=2000852736</guid>
+      <description>Forecasters are monitoring a risk of heavy precipitation and thunderstorms in the days leading up to Christmas.</description>
+    </item>
+    <item>
+      <title>Votre prochain smartphone pas cher pourrait tourner avec de la m&#233;moire d&#8217;occasion</title>
+      <link>https://www.frandroid.com/produits-android/3366167_votre-prochain-smartphone-pas-cher-pourrait-tourner-avec-de-la-memoire-doccasion</link>
+      <pubDate>Tue, 15 Dec 2026 16:08:56 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/produits-android/3366167_votre-prochain-smartphone-pas-cher-pourrait-tourner-avec-de-la-memoire-doccasion</guid>
+      <description>
+Environ 20 millions de smartphones livr&#233;s en 2026 contiendraient d&#233;j&#224; de la m&#233;moire recycl&#233;e, et ils devraient &#234;tre plus de 50 millions en 2027, d'apr&#232;s une &#233;tude de Counterpoint Research publi&#233;e le 14 d&#233;cembre.
+</description>
+    </item>
+    <item>
+      <title>Apple expands the App Store&#8217;s business model by letting devs offer group subscriptions</title>
+      <link>https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/</link>
+      <pubDate>Tue, 15 Dec 2026 16:07:47 +0000</pubDate>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198804</guid>
+      <description>Apple's new Group Purchases could help Apple accelerate App Store revenue growth by expanding its reach beyond individual consumers.</description>
+    </item>
+    <item>
+      <title>'Resetting the password is not enough': This new phishing kit can hijack Microsoft accounts in as little as 18 seconds</title>
+      <link>https://www.techradar.com/pro/security/resetting-the-password-is-not-enough-this-new-phishing-kit-can-hijack-microsoft-accounts-in-as-little-as-18-seconds</link>
+      <pubDate>Tue, 15 Dec 2026 16:05:00 +0000</pubDate>
+      <guid isPermaLink="false">aDyUyDBuKKvRM6JRX4sog8</guid>
+      <description>Hostile Harbor can create a new MFA device in 18 seconds, granting attackers persistent access to email inboxes.</description>
+    </item>
+    <item>
+      <title>Public&#8217;s new trading platform is built around AI</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform</link>
+      <pubDate>2026-12-15T11:03:16-05:00</pubDate>
+      <guid isPermaLink="false">https://www.theverge.com/?p=1056406</guid>
+      <description>The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [&#8230;]</description>
+    </item>
+    <item>
+      <title>Apple Music lance Selfie Sing&#160;: votre iPhone peut d&#233;sormais vous filmer en plein karaok&#233;</title>
+      <link>https://www.01net.com/actualites/apple-music-lance-selfie-sing-votre-iphone-peut-desormais-vous-filmer-en-plein-karaoke.html</link>
+      <pubDate>Tue, 15 Dec 2026 16:03:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.01net.com/?p=1388625</guid>
+      <description>Apple vient d'annoncer Selfie Sing sur Apple Music. Disponible avec iOS 27.3, cette fonctionnalit&#233; permet de se filmer en train de chanter sur certains morceaux, paroles &#224; l'&#233;cran, puis de partager la vid&#233;o avec ses proches, ou sur les r&#233;seaux sociaux.</description>
+    </item>
+    <item>
+      <title>8BitDo&#8217;s New Retro Keyboard Is Pure Nostalgia for the Coolest Car You Never Owned</title>
+      <link>https://gizmodo.com/8bitdo-riviera-keyboard-mouse-2000852746</link>
+      <pubDate>Tue, 15 Dec 2026 16:00:03 +0000</pubDate>
+      <guid isPermaLink="false">https://gizmodo.com/?p=2000852746</guid>
+      <description>Seriously, when&#8217;s the last time you thought about the 1950s-era Riviera or famed designer Hartmut Esslinger?</description>
+    </item>
+    <item>
+      <title>Science Corp. Is Making a &#8216;Living&#8217; Brain Implant</title>
+      <link>https://www.wired.com/story/science-corp-living-brain-implant/</link>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+      <guid isPermaLink="false">6b201b32cbd8bb2cb5cee408</guid>
+      <description>The company is working on treating Parkinson&#8217;s disease with a device that has living brain cells and electronic components.</description>
+    </item>
+    <item>
+      <title>Apple starts shipping Mac minis assembled at its Houston campus</title>
+      <link>https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/</link>
+      <pubDate>Tue, 15 Dec 2026 15:59:39 +0000</pubDate>
+      <guid isPermaLink="false">https://www.engadget.com/2346689/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/</guid>
+      <description>The first units will arrive next week.</description>
+    </item>
+    <item>
+      <title>The simplest way to move your Android Auto taskbar anywhere you want</title>
+      <link>https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/</link>
+      <pubDate>Tue, 15 Dec 2026 15:45:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide/</guid>
+      <description>Your Android Auto taskbar is stuck on the bottom or the side, and there's no setting to move it. A few quirks decide which one you get and how to switch.</description>
+    </item>
+    <item>
+      <title>Asus says it will 'feature next-generation graphics cards' at CES 2027</title>
+      <link>https://www.techradar.com/computing/gpu/asus-says-itll-feature-next-generation-graphics-cards-at-ces-2027-are-we-really-set-to-see-a-new-gpu-from-amd-nvidia-or-even-intel</link>
+      <pubDate>Tue, 15 Dec 2026 15:39:45 +0000</pubDate>
+      <guid isPermaLink="false">s3BjckJWDUbTrRom5gjq8a</guid>
+      <description>Everyone is busy trying to decode what this means, but I think I might have the answer.</description>
+    </item>
+    <item>
+      <title>Le Galaxy S27 Pro fait encore parler de lui, voici les derni&#232;res fuites</title>
+      <link>https://www.01net.com/actualites/le-galaxy-s27-pro-fait-encore-parler-de-lui-voici-les-dernieres-fuites.html</link>
+      <pubDate>Tue, 15 Dec 2026 15:34:28 +0000</pubDate>
+      <guid isPermaLink="false">https://www.01net.com/?p=1388458</guid>
+      <description>D&#233;but 2027, on s'attend &#224; l'arriv&#233;e des nouveaux Galaxy S et avec eux, un nouveau smartphone. Il s'agirait du Samsung Galaxy S27 Pro, sorte de Galaxy S27 Ultra un peu plus petit. &#199;a tombe bien, on vient d'apprendre quelles seraient ses dimensions.</description>
+    </item>
+    <item>
+      <title>Not&#233; 10/10 chez nous, le MacBook Pro 14 M5 Pro (2026) perd 331 &#8364; gr&#226;ce &#224; un code promo de No&#235;l</title>
+      <link>https://www.frandroid.com/bons-plans/3365945_note-10-10-chez-nous-le-macbook-pro-14-m5-pro-2026-perd-331-e-grace-a-un-code-promo-de-noel</link>
+      <pubDate>Tue, 15 Dec 2026 15:32:28 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/bons-plans/3365945_note-10-10-chez-nous-le-macbook-pro-14-m5-pro-2026-perd-331-e-grace-a-un-code-promo-de-noel</guid>
+      <description>
+Le MacBook Pro 14 M5 Pro (2026) en version 24 Go de RAM et 1 To de stockage passe de 2 899 euros &#224; 2 568 euros chez Cdiscount avec le code NOEL100. Un PC portable qui vise les professionnels et les cr&#233;atifs, et qui devient un tout petit peu plus accessible.
+</description>
+    </item>
+    <item>
+      <title>The Dia browser is going all in on the split screen</title>
+      <link>https://www.theverge.com/tech/1056331/dia-browser-splits-ai</link>
+      <pubDate>2026-12-15T10:30:00-05:00</pubDate>
+      <guid isPermaLink="false">https://www.theverge.com/?p=1056331</guid>
+      <description>The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? "I don't think anyone gives a fuck about AI," CEO Josh Miller says. "And I think people hate it more than anything." That might sound like it puts an AI [&#8230;]</description>
+    </item>
+    <item>
+      <title>Global police forces launch 'Operation Dystopia' to shut down massive Akira ransomware campaign, seizing millions of dollars in cryptocurrency and over 300 servers and domains</title>
+      <link>https://www.techradar.com/pro/security/global-police-forces-launch-operation-dystopia-to-shut-down-massive-akira-ransomware-campaign-seizing-millions-of-dollars-in-cryptocurrency-and-over-300-servers-and-domains</link>
+      <pubDate>Tue, 15 Dec 2026 15:15:00 +0000</pubDate>
+      <guid isPermaLink="false">spYaP64BeEoVhjoHY5aFmA</guid>
+      <description>One person was also arrested, allegedly the operator of Akira's bulletproof hosting.</description>
+    </item>
+    <item>
+      <title>Microsoft punit les machines Windows 11 sans TPM 2.0, mais ce n&#8217;est pas voulu</title>
+      <link>https://www.frandroid.com/marques/microsoft/3365791_microsoft-punit-les-machines-windows-11-sans-tpm-2-0-mais-ce-nest-pas-voulu</link>
+      <pubDate>Tue, 15 Dec 2026 15:14:54 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/marques/microsoft/3365791_microsoft-punit-les-machines-windows-11-sans-tpm-2-0-mais-ce-nest-pas-voulu</guid>
+      <description>
+Microsoft a reconnu ce lundi 14 d&#233;cembre que les mises &#224; jour de s&#233;curit&#233; de novembre 2026 font ralentir et geler des postes Windows 11 virtuels d&#233;pourvus de puce TPM 2.0. Windows 11 exige pourtant cette puce depuis son annonce en 2021.
+</description>
+    </item>
+    <item>
+      <title>L&#8217;Apple TV 4K dispara&#238;t du site de Free, et cette fois rien ne laisse esp&#233;rer son retour</title>
+      <link>https://www.frandroid.com/marques/free/3366069_lapple-tv-4k-disparait-du-site-de-free-et-cette-fois-rien-ne-laisse-esperer-son-retour</link>
+      <pubDate>Tue, 15 Dec 2026 15:14:19 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/marques/free/3366069_lapple-tv-4k-disparait-du-site-de-free-et-cette-fois-rien-ne-laisse-esperer-son-retour</guid>
+      <description>
+Free ne propose plus l'Apple TV 4K &#224; ses abonn&#233;s Freebox, et la page d&#233;di&#233;e au bo&#238;tier a disparu de son site. Lors des retraits pr&#233;c&#233;dents, Free affichait &#171;&#160;stock &#233;puis&#233;&#160;&#187; ou &#171;&#160;bient&#244;t de retour&#160;&#187;. Cette fois, il n'affiche rien.
+</description>
+    </item>
+    <item>
+      <title>Mini PC : notre comparatif 2026 des meilleurs mod&#232;les test&#233;s, de 300 &#224; 1 700 euros</title>
+      <link>https://www.frandroid.com/guide-dachat/2472618_meilleurs-mini-pc-quel-modele-choisir</link>
+      <pubDate>Tue, 15 Dec 2026 15:12:22 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/guide-dachat/2472618_meilleurs-mini-pc-quel-modele-choisir</guid>
+      <description>
+Vous voulez un mini ordinateur de bureau compact, efficace et pas trop cher ? Le mini PC, petit et livr&#233; cl&#233; en main, est fait pour vous. Voici les meilleurs mini PC test&#233;s et pass&#233;s en revue dans notre comparatif 2026, avec notre avis complet sur chaque mod&#232;le.
+</description>
+    </item>
+    <item>
+      <title>Nvidia reportedly pauses AI chip shipments to China</title>
+      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
+      <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198785</guid>
+      <description>Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.</description>
+    </item>
+    <item>
+      <title>How to defend AI agents against prompt-based attacks</title>
+      <link>https://www.techradar.com/pro/how-to-defend-ai-agents-against-prompt-based-attacks</link>
+      <pubDate>Tue, 15 Dec 2026 15:10:14 +0000</pubDate>
+      <guid isPermaLink="false">4eHVMLr6cMgZHGEX8yb4ZK</guid>
+      <description>Prompt injection and memory poisoning are putting agentic AI at risk &#8211; here&#8217;s how to fight back</description>
+    </item>
+    <item>
+      <title>Forfait mobile : pourquoi une enveloppe de 100 Go chaque mois est-elle utile ? [Sponso]</title>
+      <link>https://www.frandroid.com/telecom/forfait-mobile/3364691_forfait-mobile-pourquoi-une-enveloppe-de-100-go-chaque-mois-est-elle-utile</link>
+      <pubDate>Tue, 15 Dec 2026 15:03:41 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/telecom/forfait-mobile/3364691_forfait-mobile-pourquoi-une-enveloppe-de-100-go-chaque-mois-est-elle-utile</guid>
+      <description>
+Un forfait 5G sans engagement de 100 Go &#224; 13,99 &#8364; par mois : ce forfait mobile de Bouygues Telecom r&#233;pond &#224; de gros besoins en mati&#232;re d'Internet mobile. 
+</description>
+    </item>
+    <item>
+      <title>Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays</title>
+      <link>https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/</link>
+      <pubDate>Tue, 15 Dec 2026 15:02:42 +0000</pubDate>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198784</guid>
+      <description>The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.</description>
+    </item>
+    <item>
+      <title>Apr&#232;s un million de pliages, l&#8217;iPhone Duo tient encore, sa charni&#232;re, beaucoup moins</title>
+      <link>https://www.frandroid.com/marques/apple/3365423_apres-un-million-de-pliages-liphone-duo-tient-encore-sa-charniere-beaucoup-moins</link>
+      <pubDate>Tue, 15 Dec 2026 14:59:31 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/marques/apple/3365423_apres-un-million-de-pliages-liphone-duo-tient-encore-sa-charniere-beaucoup-moins</guid>
+      <description>
+Le site sp&#233;cialis&#233; CNET a voulu estimer par ses propres moyens l'endurance de la charni&#232;re d'un iPhone Duo. Le smartphone a encaiss&#233; plus d'un million de pliages et son &#233;cran fonctionne toujours, m&#234;me si la charni&#232;re montre des signes d'usure.
+</description>
+    </item>
+    <item>
+      <title>PSA: What Marvel fans need to know before Avengers: Doomsday</title>
+      <link>https://mashable.com/entertainment/avengers-doomsday-spoilers-psa</link>
+      <pubDate>Tue, 15 Dec 2026 14:58:13 +0000</pubDate>
+      <guid isPermaLink="false">06NIlZjS1HcXa9nb5VeRhwY</guid>
+      <description>Following the "Avengers: Doomsday" world premiere, major plot points have leaked online. Log off to avoid spoilers.</description>
+    </item>
+    <item>
+      <title>Tesla gets the green light for FSD rollout in Europe</title>
+      <link>https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout</link>
+      <pubDate>2026-12-15T09:57:35-05:00</pubDate>
+      <guid isPermaLink="false">https://www.theverge.com/?p=1056326</guid>
+      <description>Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is "ready to go," and that rollout will begin once formal [&#8230;]</description>
+    </item>
+    <item>
+      <title>Appels inconnus sur WhatsApp : la b&#234;ta Android affiche leur motif avant que vous d&#233;crochiez</title>
+      <link>https://www.frandroid.com/marques/meta/3365445_appels-inconnus-sur-whatsapp-la-beta-android-affiche-leur-motif-avant-que-vous-decrochiez</link>
+      <pubDate>Tue, 15 Dec 2026 14:55:18 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/marques/meta/3365445_appels-inconnus-sur-whatsapp-la-beta-android-affiche-leur-motif-avant-que-vous-decrochiez</guid>
+      <description>
+Gr&#226;ce &#224; une nouvelle fonction de filtrage, WhatsApp pourra demander aux num&#233;ros inconnus de justifier leur appel avant de retranscrire leur r&#233;ponse &#224; l&#8217;&#233;cran. De quoi &#233;viter les d&#233;marchages et les appels suspects sans risquer de passer &#224; c&#244;t&#233; d&#8217;un appel important.
+</description>
+    </item>
+    <item>
+      <title>Moins de 150 &#8364; pour une carte m&#232;re AM5 Wi-Fi 6E taill&#233;e pour le Ryzen 9800X3D : c&#8217;est le moment d&#8217;en profiter</title>
+      <link>https://www.frandroid.com/bons-plans/3366057_asus-tuf-gaming-b850-e-wifi-cette-carte-mere-am5-avec-wi-fi-6e-passe-sous-les-150-e</link>
+      <pubDate>Tue, 15 Dec 2026 14:54:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/bons-plans/3366057_asus-tuf-gaming-b850-e-wifi-cette-carte-mere-am5-avec-wi-fi-6e-passe-sous-les-150-e</guid>
+      <description>
+L'Asus TUF Gaming B850-E WiFi est une carte m&#232;re AM5 con&#231;ue pour les Ryzen 9000, 8000 et 7000. Elle a le Wi-Fi 6E, le PCIe 5.0 et un &#233;tage d'alimentation costaud. Elle est affich&#233;e &#224; 149,99 euros au lieu de 169,99 euros sur Amazon.
+</description>
+    </item>
+    <item>
+      <title>Amazon has dropped banging audio deals before Christmas: Score last-minute savings on Bose, Apple, and Sony</title>
+      <link>https://mashable.com/tech/best-last-minute-christmas-audio-deals-2026</link>
+      <pubDate>Tue, 15 Dec 2026 14:46:47 +0000</pubDate>
+      <guid isPermaLink="false">029rSi7c1S0V6Tt4MtYYsDx</guid>
+      <description>Save up to 45% on Bose headphones, AirPods, Sony earbuds, and JBL speakers with Amazon's last-minute Christmas deals.</description>
+    </item>
+    <item>
+      <title>Run more apps on your PC by adjusting these settings</title>
+      <link>https://www.engadget.com/2340199/run-more-apps-on-pc-adjust-settings/</link>
+      <pubDate>Tue, 15 Dec 2026 14:45:00 +0000</pubDate>
+      <guid isPermaLink="false">https://www.engadget.com/2340199/run-more-apps-on-pc-adjust-settings/</guid>
+      <description>Your PC may be using memory on things you never open. Tweak a few settings to reclaim some RAM and run more apps without buying new hardware.</description>
+    </item>
+    <item>
+      <title>watchOS 27.3 : Apple suspend deux fonctions IA controvers&#233;es</title>
+      <link>https://www.frandroid.com/marques/apple/3365721_watchos-27-3-apple-suspend-deux-fonctions-ia-controversees</link>
+      <pubDate>Tue, 15 Dec 2026 14:44:08 +0000</pubDate>
+      <guid isPermaLink="false">https://www.frandroid.com/marques/apple/3365721_watchos-27-3-apple-suspend-deux-fonctions-ia-controversees</guid>
+      <description>
+Le d&#233;ploiement de watchOS 37.3 a d&#233;marr&#233;, mais sans la pr&#233;sence de deux fonctionnalit&#233;s li&#233;es &#224; l'intelligence artificielle. En cause : une pol&#233;mique autour du respect de la vie priv&#233;e des utilisateurs.
+</description>
+    </item>
+    <item>
+      <title>Claude peut d&#233;sormais cr&#233;er des widgets pour votre smartphone</title>
+      <link>https://www.01net.com/actualites/claude-peut-desormais-creer-des-widgets-pour-votre-smartphone.html</link>
+      <pubDate>Tue, 15 Dec 2026 14:42:33 +0000</pubDate>
+      <guid isPermaLink="false">https://www.01net.com/?p=1388470</guid>
+      <description>D&#233;crire en une phrase le widget dont on r&#234;ve, puis le voir s'installer parmi les ic&#244;nes : Claude sait d&#233;sormais le faire sur iPhone, iPad et Android. La condition tient en un mot : l'abonnement.</description>
     </item>
   </channel>
 </rss>
